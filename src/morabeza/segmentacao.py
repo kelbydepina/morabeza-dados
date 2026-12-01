@@ -111,3 +111,12 @@ def grafico_segmentos(coords: pd.DataFrame, segmentos: pd.Series, caminho: str) 
     # EXTENSÃO: com matplotlib, um scatter por segmento (pc1 no eixo x, pc2 no eixo y),
     #           legenda, títulos dos eixos, e fig.savefig(caminho). Usa matplotlib.use("Agg") para gravar sem abrir janela.
     raise NotImplementedError("Extensão por fazer")
+
+
+# Segmentos (k = 3)
+# - Clientes regulares (311): compram com frequência e há pouco tempo, mas gastam pouco.
+#   Ação: promoções de volume para aumentar o valor de cada encomenda.
+# - Grandes clientes (74): maioria HORECA, compram muito e muitas vezes.
+#   Ação: gestor de conta dedicado e condições especiais para os fidelizar.
+# - Clientes em risco (92): há cerca de 230 dias sem comprar.
+#   Ação: campanha de reativação, com contacto direto e uma oferta de regresso.
